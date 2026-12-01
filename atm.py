@@ -1,3 +1,4 @@
+# Create an ATM simulator that verifies a PIN and allows users to check their balance, deposit money, withdraw money, and exit while handling invalid inputs and insufficient balance.
 balance = 10000
 pin = input("Enter the pin: ")
 
