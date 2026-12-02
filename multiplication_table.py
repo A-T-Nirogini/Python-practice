@@ -1,4 +1,4 @@
-
+#multiplication table
 a=int(input("Enter the Number :"))
 
 
