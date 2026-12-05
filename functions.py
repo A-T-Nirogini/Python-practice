@@ -1,3 +1,4 @@
+#functions examples
 print("happy birthday".upper())
 print("happy birthday".lower())
 print("happy birthday".capitalize())
