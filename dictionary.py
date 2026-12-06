@@ -18,4 +18,12 @@ print(a)
 del a["Subjects"]
 print(a)
 del a
-print(a) #error because the dictionary is deleted
+#print(a) error because the dictionaryis deleted
+
+
+car = {
+  "Brand": "Ford",
+  "Model": "Mustang",
+  "Color": "red"
+}
+print("Color" in car)
