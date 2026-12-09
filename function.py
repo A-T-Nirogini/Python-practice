@@ -1,3 +1,4 @@
+# Function to perform addition
 def add():
     print("Addition")
     a=input("Enter a number to add: ")
