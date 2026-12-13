@@ -2,12 +2,12 @@ username="Nirogini"
 password=123
 
 def validate(a,b):
-    if(username=="Nirogini" and password==123):
+    if(username==a and password==b):
         return True
     else:
         return False
 
 a=input("Enter username:")
-b=input("Enter password:")
+b=int(input("Enter password:"))
 
 print(validate(a,b))
